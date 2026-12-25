@@ -195,7 +195,7 @@ flowchart LR
 
 - 🤖 **AI Automation Agency — Co-Founder** · Building client automation systems using n8n, LLM APIs, and custom integrations. Delivered 3D configurators, AR try-on tools, and an AI digital-human demo for clients.
 - 🎓 **Google Gemini Campus Ambassador** · Representing Google's Gemini AI ecosystem; running campus workshops and product demos.
-- 🌍 **Open-Source Contributor** · Active across GSSoC, SHAP eSoC, Hacktoberfest, and API Dash (`foss42/apidash`); currently focusing on **MIT App Inventor** (`mit-cml/appinventor-sources`) for GSoC 2027.
+- 🌍 **Open-Source Contributor** · Active across GSSoC, SHAP eSoC, and Hacktoberfest; currently focusing on **MIT App Inventor** (`mit-cml/appinventor-sources`) for GSoC 2027.
 
 <img src="https://raw.githubusercontent.com/vanshikasoni22/Vanshikasoni22/main/assets/divider.svg" width="100%" alt="---"/>
 
@@ -208,11 +208,10 @@ flowchart LR
 | 🧩 [MIT App Inventor (`mit-cml/appinventor-sources`)](https://github.com/mit-cml/appinventor-sources) | Exploring codebase, local setup &amp; preparing contributions ([fork](https://github.com/vanshikasoni22/appinventor-sources)) | 🔍 Exploring |
 | 🎯 Google Summer of Code 2027 | Aspiring GSoC 2027 contributor targeting MIT App Inventor | 🌱 Preparing |
 
-### Previous &amp; Parallel Participation
+### Previous Participation
 
 | Program / Project | Role | Status |
 |---|---|---|
-| 🔧 [API Dash (`foss42/apidash`)](https://github.com/foss42/apidash) | Open-Source Experience (Dart/Flutter) | 🧩 Parallel / Prior |
 | 🏆 GSSoC (GirlScript Summer of Code) | Contributor | ✅ Participated |
 | 🌟 SHAP eSoC | Contributor | ✅ Participated |
 | 🎃 Hacktoberfest Hack Day | Contributor | ✅ Participated |
